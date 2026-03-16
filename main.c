@@ -1,6 +1,8 @@
 #include <stdio.h>
 int main(){
-  int a=2;
-  int b=3;
+  int a;
+  int b;
+  scanf(%d, $a);
+  scanf(%d, $b);
   printf("Zbir je: %d" a+b);
 }
